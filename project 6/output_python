@@ -1,0 +1,59 @@
+Expected Output
+================================
+ EVM TESTBENCH
+================================
+Test 1: Candidate 1 vote - PASS
+Test 2: Candidate 2 votes - PASS
+Test 3: Candidate 3 vote - PASS
+Test 4: Candidate 4 votes - PASS
+
+================================
+TEST RESULTS
+================================
+Candidate 1: 1
+Candidate 2: 2
+Candidate 3: 1
+Candidate 4: 3
+================================
+All basic tests completed.
+
+
+
+Example of actual EVM execution:-
+==============================
+   ELECTRONIC VOTING MACHINE
+==============================
+1. Candidate 1
+2. Candidate 2
+3. Candidate 3
+4. Candidate 4
+5. Show Results
+6. Exit
+==============================
+Enter your choice: 1
+
+Vote recorded for Candidate 1
+
+Enter your choice: 2
+
+Vote recorded for Candidate 2
+
+Enter your choice: 2
+
+Vote recorded for Candidate 2
+
+Enter your choice: 4
+
+Vote recorded for Candidate 4
+
+Enter your choice: 5
+
+==============================
+         ELECTION RESULTS
+==============================
+Candidate 1: 1 votes
+Candidate 2: 2 votes
+Candidate 3: 0 votes
+Candidate 4: 1 votes
+==============================
+Winner: Candidate 2
